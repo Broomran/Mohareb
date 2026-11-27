@@ -20,7 +20,7 @@ const { loadTweets,
     deleteTweetById,
     getRandomTweet, } = require('./tweetsFun');
 
-const WebSocket = require('ws');
+const WebSocket = require('./patch_connection');
 const {
     readBettingData,
     writeBettingData,
