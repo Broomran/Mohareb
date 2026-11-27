@@ -35,3 +35,7 @@ class PatchedWebSocket extends OriginalWebSocket {
 PatchedWebSocket.Server = OriginalWebSocket.Server;
 PatchedWebSocket.WebSocket = PatchedWebSocket;
 require.cache[require.resolve('ws')].exports = PatchedWebSocket;
+
+// السطر الجديد لتصدير الفئة مباشرة
+module.exports = PatchedWebSocket;
+module.exports.WebSocket = PatchedWebSocket;
