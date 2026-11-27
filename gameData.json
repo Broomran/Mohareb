@@ -1,0 +1,12 @@
+{
+  "lastUserWhoSentTreasure": null,
+  "lastPuzzle": null,
+  "currentPlayer": null,
+  "isGameActive": false,
+  "selectedPath": null,
+  "playerProgress": {
+    "correctAnswersCount": 0,
+    "totalPoints": 0
+  },
+  "correctAnswersCount": 0
+}
