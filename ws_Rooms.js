@@ -74,7 +74,7 @@ let reconnectAttempts = 0;
 const ws_Rooms = async ({ username, password, roomName }) => {
     const createSocketConnection = () => {
 
-        const socket = new WebSocket('wss://chatp.net:5333/server');
+        const socket = new WebSocket('wss://chatp.net:5335/server');
 
 
         const cricketGameTimeouts = new Map();
